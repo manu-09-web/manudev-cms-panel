@@ -145,7 +145,7 @@ export function EditorPlantillaView({ templateId, avisar }: Props) {
             </Grupo>
             <div className="md-dos">
               <Grupo titulo="Modo inicial"><Elegir valor={texto('mode')} opciones={[['auto', 'sistema'], ['claro', 'claro'], ['oscuro', 'oscuro']]} alCambiar={(v) => poner('mode', v)} /></Grupo>
-              <Grupo titulo="Grises del modo oscuro"><Elegir valor={texto('palette')} opciones={[['neutral', 'neutral'], ['calida', 'cálida'], ['fria', 'fría']]} alCambiar={(v) => poner('palette', v)} /></Grupo>
+              <Grupo titulo="Paleta del modo oscuro"><Elegir valor={texto('palette')} opciones={[['neutral', 'neutral'], ['calida', 'cálida'], ['fria', 'fría'], ['manudev', 'manu.dev']]} alCambiar={(v) => poner('palette', v)} /></Grupo>
             </div>
             <div className="md-tres">
               <label className="md-campo"><span>Letra de títulos</span>
